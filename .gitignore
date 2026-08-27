@@ -1,24 +1,75 @@
-# Compiled class file
-*.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# ==========================================
+# 1. Build Tools & Compiled Artifacts
+# ==========================================
+# Maven compiled output
+target/
 *.jar
 *.war
 *.nar
 *.ear
+*.class
 *.zip
 *.tar.gz
-*.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Gradle compiled output & cache
+build/
+.gradle/
+gradle-app.setting
+
+# Crash logs
 hs_err_pid*
 replay_pid*
+
+# ==========================================
+# 2. IDE Settings & Metadata
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+bin/
+
+# Visual Studio Code
+.vscode/
+
+# Spring Tool Suite (STS) cache
+.sts4-cache/
+.springBeans/
+
+# ==========================================
+# 3. Environments & Sensitive Secrets
+# ==========================================
+# Local environment variables and overrides
+.env
+.env.local
+*.properties.local
+*.yml.local
+
+# Keystores and private certificates
+*.jks
+*.p12
+*.key
+*.pem
+
+# ==========================================
+# 4. Logs and Temporary Files
+# ==========================================
+logs/
+*.log
+*.tmp
+*.bak
+
+# ==========================================
+# 5. OS-Specific System Files
+# ==========================================
+.DS_Store
+Thumbs.db
